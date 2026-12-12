@@ -95,6 +95,38 @@ From this project folder:
 python main.py
 ```
 
+## Customize the Location
+
+The forecast location can be changed by editing `DEFAULT_LAT` and `DEFAULT_LON`
+in `config.py`:
+
+```python
+DEFAULT_LAT = -6.2088
+DEFAULT_LON = 106.8456
+```
+
+To find coordinates for another city:
+
+1. Open the
+   [OpenWeatherMap Geocoding API documentation](https://openweathermap.org/api/geocoding-api).
+2. Use a geocoding endpoint or a location lookup service to find the city's
+   latitude and longitude.
+3. Copy the `lat` value to `DEFAULT_LAT`.
+4. Copy the `lon` value to `DEFAULT_LON`.
+5. Run `python main.py` again.
+
+Example format:
+
+```python
+# Example: coordinates for the selected location
+DEFAULT_LAT = -6.2088
+DEFAULT_LON = 106.8456
+```
+
+The `lat` and `lon` values must be numeric and can be decimal values. The
+application does not currently accept location coordinates as command-line
+arguments.
+
 ## Key Configuration Behavior
 
 `get_api_key()` uses `config.KEY` first. If the key is empty, it requires an
