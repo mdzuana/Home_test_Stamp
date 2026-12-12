@@ -1,4 +1,4 @@
-class FizzBuzzPrinter:
+class FooBarPrinter:
     def __init__(self, rules=((3, "Foo"), (5, "Bar"))):
         self.rules = rules
 
@@ -19,4 +19,4 @@ class FizzBuzzPrinter:
         return all(n % i for i in range(2, int(n ** 0.5) + 1))
 
 
-print(FizzBuzzPrinter().generate())
+print(FooBarPrinter().generate())
