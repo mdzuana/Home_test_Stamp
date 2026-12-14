@@ -13,9 +13,14 @@ def get_api_key() -> str:
         return config.KEY.strip()
     if not sys.stdin.isatty():
         raise RuntimeError("API key required. Fill OPENWEATHER in config.py or run interactively.")
-    if entered := getpass.getpass("OpenWeatherMap API key: ").strip():
-        return entered
-    raise RuntimeError("API key cannot be empty.")
+    
+    entered = getpass.getpass("OpenWeatherMap API key: ").strip()
+    if not entered:
+        raise RuntimeError("API key cannot be empty.")
+    if not entered.isprintable():
+        raise RuntimeError("Invalid characters detected (avoid Ctrl+V in CMD; use right-click to paste).")
+    return entered
+
 
 def main() -> int:
     try:

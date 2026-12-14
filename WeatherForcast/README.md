@@ -95,6 +95,10 @@ From this project folder:
 python main.py
 ```
 
+## Example Output
+
+![Jakarta Weather Forecast CLI output](<Screenshot 2026-12-12 152830.png>)
+
 ## Customize the Location
 
 The forecast location can be changed by editing `DEFAULT_LAT` and `DEFAULT_LON`

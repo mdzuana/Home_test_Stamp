@@ -57,3 +57,7 @@ The current rules can also be changed:
 printer = FooBarPrinter(rules=((2, "Even"), (3, "Three")))
 print(printer.generate(max_n=20, reverse=False))
 ```
+
+## Example Output
+
+![FooBar Printer output](<Screenshot 2026-12-12 152559.png>)
